@@ -6,7 +6,8 @@ Repository I use sometimes to host whatever I want public.
 
 # at the moment
 
-hosting atmospheric scattering simulater site
+hosting atmospheric scattering simulator draft (ai slop). Try it:
+https://darco89.github.io/coffeehouse/atmospheric-scattering-simulator/
 
 ## screenshots
 
