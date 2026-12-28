@@ -2,7 +2,20 @@
 just random stuff inside
 
 
-Repository I use sometimes to host whatever I need public.
+Repository I use sometimes to host whatever I want public.
 
 # at the moment
-Just a bunch of screenshots to register/show progress of a mod I'm developing
+
+hosting atmospheric scattering simulater site
+
+## screenshots
+
+My KSP mod screenshots. Used in:
+https://forum.kerbalspaceprogram.com/topic/231723-rscked-rover-science-continued-kerbalism-edition/
+
+my-ubuntu screenshots. Used in:
+N/A
+
+## dev-fonts
+
+fonts that i like to use in my projects
